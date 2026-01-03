@@ -1,0 +1,25 @@
+package com.Ecommerce.LoginFunctionality;
+
+import java.io.IOException;
+
+import org.apache.poi.EncryptedDocumentException;
+import org.testng.annotations.Test;
+
+import com.Ecommerce.GenericLib.ExcelUtility;
+import com.Ecommerce.GenericLib.IAutoConstant;
+
+public class LoginTest implements IAutoConstant{
+	
+	@Test
+	public void demo() throws EncryptedDocumentException, IOException
+	{
+		ExcelUtility.readExcel(EXCELPATH,LOGINSHEET, 1, 0);
+	}
+	
+	
+	
+
+	
+	
+}
+

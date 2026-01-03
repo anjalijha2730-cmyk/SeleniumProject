@@ -1,0 +1,33 @@
+package com.Ecommerce.GenericLib;
+
+public class BaseTest {
+
+	public class BaseTest implements IAutoConstant {
+		
+		public FileUtility f = new FileUtility();
+		public WebDriverUtility w = new WebDriverUtility();
+		WebDriver driver;
+		
+		@BeforeSuite
+		
+		public void connectingServer(); {
+			
+			Reporter.log("Server connected Successfully", true);
+			
+		}
+		
+		@BeforeTest
+		public void connectingDatabase();{
+			
+			Reporter.log("Database connected Succesfully", true);
+		}
+		
+		
+		
+	}
+	
+	
+	
+	
+	
+}

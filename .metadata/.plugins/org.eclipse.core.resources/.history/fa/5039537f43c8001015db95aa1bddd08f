@@ -1,0 +1,11 @@
+package DataDrivenFramework;
+
+public class AutomateFacebook {
+	
+	static String path = "./src/main/resources/TestData/Data.properties";
+	public static void main(String[] args) {
+		
+		FileUtility.readDataFromProperty(, null)
+	}
+
+}

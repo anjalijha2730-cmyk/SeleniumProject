@@ -1,0 +1,15 @@
+package DataDrivenFramework;
+
+import java.io.FileInputStream;
+
+public class FetchDataFromExcel {
+	
+	static String path = "./src/main/resources/TestData/Book1.xlsx";
+	
+	public static void main(String[] args) {
+		
+		FileInputStream file = new FileInputStream(path);
+		
+	}
+
+}

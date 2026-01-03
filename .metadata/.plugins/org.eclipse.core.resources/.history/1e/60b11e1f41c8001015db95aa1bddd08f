@@ -1,0 +1,10 @@
+package DataDrivenFramework;
+
+public class FetchDataFromExcel {
+	
+	public static void main(String[] args) {
+		
+		
+	}
+
+}

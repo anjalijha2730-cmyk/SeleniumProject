@@ -1,0 +1,17 @@
+package DataDrivenFramework;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+public class FetchDataFromPropertyFile {
+	
+	static String path = "./src/main/resources/TestData/Data.properties";
+	
+	public static void main(String[] args) throws FileNotFoundException {
+		
+		FileInputStream file = new FileInputStream(path);
+		
+		
+	}
+
+}

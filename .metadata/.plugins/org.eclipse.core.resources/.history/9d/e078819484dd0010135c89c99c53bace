@@ -1,0 +1,22 @@
+package com.Ecommerce.LoginFunctionality;
+
+import org.testng.annotations.Test;
+
+import com.Ecommerce.GenericLib.ExcelUtility;
+import com.Ecommerce.GenericLib.IAutoConstant;
+
+public class LoginTest implements IAutoConstant{
+	
+	@Test
+	public void demo()
+	{
+		ExcelUtility.readExcel(, null, 0, 0)
+	}
+	
+	
+	
+
+	
+	
+}
+

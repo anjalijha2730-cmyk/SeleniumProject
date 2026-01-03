@@ -1,0 +1,13 @@
+package DataDrivenFramework;
+
+public class FetchDataFromPropertyFile {
+	
+	
+	public static void main(String[] args) {
+		
+		
+	}
+	
+	
+
+}

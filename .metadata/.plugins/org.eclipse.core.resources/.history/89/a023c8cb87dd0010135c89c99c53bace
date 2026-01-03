@@ -1,0 +1,24 @@
+package com.Ecommerce.LoginFunctionality;
+
+import org.testng.annotations.DataProvider;
+
+import com.Ecommerce.GenericLib.BaseTest;
+import com.Ecommerce.GenericLib.IAutoConstant;
+
+public class LoginTest extends BaseTest{
+	
+	
+	@DataProvider(name = "demo")
+	public Object[][] loginData()
+	{
+		return e.readAllData(EXCELPATH, LOGINSHEET);
+	}
+	
+	
+	
+	
+
+	
+	
+}
+

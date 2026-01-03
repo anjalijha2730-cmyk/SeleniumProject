@@ -1,0 +1,17 @@
+package DataDrivenFramework;
+
+import java.io.IOException;
+
+import org.apache.poi.EncryptedDocumentException;
+
+public class WorkingWithExcel {
+	
+	static String path = "./src/main/resources/TestData/Book1.xlsx";
+	
+	
+	public static void main(String[] args) throws EncryptedDocumentException, IOException {
+		
+		FileUtility.readDataFromExcel(path,"Data", 1, 0);
+	}
+
+}

@@ -1,0 +1,16 @@
+package DataDrivenFramework;
+
+import java.io.FileInputStream;
+
+public class FetchDataFromPropertyFile {
+	
+	String path = "./src/main/resources/TestData/Data.properties";
+	
+	public static void main(String[] args) {
+		
+		FileInputStream file = new FileInputStream()
+		
+		
+	}
+
+}

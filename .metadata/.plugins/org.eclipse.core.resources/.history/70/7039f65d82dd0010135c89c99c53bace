@@ -1,0 +1,23 @@
+package com.Ecommerce.TestScript;
+
+import java.io.IOException;
+
+import org.testng.annotations.DataProvider;
+
+import com.Ecommerce.GenericLib.BaseTest;
+
+public class EndToEndFlowTest extends BaseTest {
+	
+	
+	@DataProvider(name ="Data")
+	public Object[][] loginData() throws IOException
+	{
+		return e.readAllData(EXCELPATH, LOGINSHEET);
+	}
+	
+	
+
+
+	
+
+}
